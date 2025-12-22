@@ -10,7 +10,6 @@
 This repository contains a **quran app** that implements Coroutines , mvvm architecture , clean architecture , navigation component , hilt , etc.... using kotlin language
 
 
-![](https://github.com/adelayman1/QuranApp./blob/master/images/allAppImage.jpg)
 
 ## App Overview
 
