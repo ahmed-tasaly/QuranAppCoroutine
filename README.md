@@ -15,11 +15,8 @@ This repository contains a **quran app** that implements Coroutines , mvvm archi
 ## App Overview
 
 - this screen view all surahs in quran
-<img src="https://github.com/adelayman1/QuranApp./blob/master/images/image1.jpg" width="300" />
 
 - this screen view surah the user selected it
-<img src="https://github.com/adelayman1/QuranApp./blob/master/images/image2.jpg" width="300" />
-<img src="https://github.com/adelayman1/QuranApp./blob/master/images/image3.jpg" width="300" />
 
 
 
