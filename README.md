@@ -3,7 +3,10 @@
 <a href="https://www.linkedin.com/in/adel-ayman-2497ab1b3/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
+
   
+    ## تنبيه هام ال API فيه أخطاء قمت بإزالته
+
 This repository contains a **quran app** that implements Coroutines , mvvm architecture , clean architecture , navigation component , hilt , etc.... using kotlin language
 
 
